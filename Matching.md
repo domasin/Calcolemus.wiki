@@ -1,1 +1,0 @@
-Matching is a cut-down version of unification in which the instantiation of variables is allowed only in the first term.
